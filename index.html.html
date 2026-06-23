@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dr. Shreya Vemuganti | Academic Profile</title>
+  <style>
+    :root {
+      --crimson: #841617;
+      --dark: #1f2933;
+      --muted: #5f6b7a;
+      --light: #f6f7f9;
+      --border: #d9dde3;
+      --accent: #f2e7e7;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--dark);
+      background: #ffffff;
+      line-height: 1.5;
+    }
+    .page {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 36px 42px;
+    }
+    header {
+      display: grid;
+      grid-template-columns: 1.8fr 1fr;
+      gap: 28px;
+      align-items: start;
+      border-bottom: 4px solid var(--crimson);
+      padding-bottom: 24px;
+    }
+    .eyebrow {
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--crimson);
+      font-size: 12px;
+      font-weight: bold;
+      margin-bottom: 8px;
+    }
+    h1 {
+      font-size: 38px;
+      line-height: 1.1;
+      margin: 0 0 10px;
+      color: #111827;
+    }
+    .title {
+      font-size: 16px;
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+    .summary {
+      font-size: 17px;
+      max-width: 760px;
+      margin: 0;
+    }
+    .contact-card {
+      background: var(--light);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+      font-size: 14px;
+    }
+    .contact-card strong { color: #111827; }
+    .links { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 8px; }
+    .links a {
+      text-decoration: none;
+      color: var(--crimson);
+      border: 1px solid var(--crimson);
+      border-radius: 999px;
+      padding: 5px 10px;
+      font-size: 13px;
+      font-weight: bold;
+    }
+    section { margin-top: 26px; }
+    h2 {
+      font-size: 20px;
+      margin: 0 0 12px;
+      color: var(--crimson);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 22px;
+    }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+    .card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px;
+    }
+    .card h3 {
+      margin: 0 0 8px;
+      font-size: 16px;
+      color: #111827;
+    }
+    ul { margin: 8px 0 0 20px; padding: 0; }
+    li { margin: 4px 0; }
+    .tag-row { display: flex; flex-wrap: wrap; gap: 8px; }
+    .tag {
+      background: var(--accent);
+      color: var(--crimson);
+      padding: 6px 10px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: bold;
+    }
+    .project-list p, .publication-list p { margin: 0 0 10px; }
+    .small { color: var(--muted); font-size: 13px; }
+    footer {
+      margin-top: 28px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 13px;
+    }
+    @media print {
+      body { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+      .page { padding: 22px 30px; max-width: none; }
+      h1 { font-size: 30px; }
+      .summary { font-size: 14px; }
+      section { margin-top: 16px; }
+      .card { padding: 12px; }
+      h2 { font-size: 17px; }
+      h3 { font-size: 14px; }
+      body, li, p { font-size: 12px; }
+      .links a, .tag { font-size: 11px; padding: 4px 8px; }
+    }
+    @media (max-width: 800px) {
+      .page { padding: 24px; }
+      header, .grid-2, .grid-3 { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header>
+      <div>
+        <div class="eyebrow">Academic Profile / Faculty Website</div>
+        <h1>Dr. Shreya Vemuganti</h1>
+        <div class="title">Assistant Professor | School of Civil Engineering and Environmental Science | University of Oklahoma</div>
+        <p class="summary">
+          Dr. Vemuganti leads research at the intersection of advanced infrastructure materials, durability, polymer concrete, FRP composites, and concrete additive manufacturing. Her work focuses on developing resilient, sustainable, and high-performance systems for transportation and water-resource infrastructure.
+        </p>
+      </div>
+      <aside class="contact-card">
+        <p><strong>IMMeRSE Lab</strong><br />Innovation in Multi-functional Materials for Resilience and Structural Efficiency</p>
+        <p><strong>Office:</strong> Carson Engineering Center, Room 424<br />University of Oklahoma, Norman, OK</p>
+        <p><strong>Email:</strong> svemugan@ou.edu</p>
+        <div class="links">
+          <a href="#">CV</a>
+          <a href="#">Google Scholar</a>
+          <a href="#">Lab Website</a>
+          <a href="#">ORCID</a>
+        </div>
+      </aside>
+    </header>
+
+    <section>
+      <h2>Research Vision</h2>
+      <p>
+        The IMMeRSE Lab advances materials and structural systems that improve infrastructure durability, constructability, and resilience. Current research integrates experimental mechanics, material characterization, durability testing, digital manufacturing, and computational tools to address pressing challenges in bridges, culverts, pavements, repair systems, and emerging 3D-printed infrastructure.
+      </p>
+    </section>
+
+    <section>
+      <h2>Research Themes</h2>
+      <div class="grid-3">
+        <div class="card"><h3>Polymer Concrete & Repair</h3><p>Design, characterization, and durability of polymer concrete and resin-based repair systems for harsh service environments.</p></div>
+        <div class="card"><h3>FRP Composite Systems</h3><p>GFRP/CFRP reinforcement, composite action, and hybrid strengthening strategies for concrete and culvert infrastructure.</p></div>
+        <div class="card"><h3>Concrete 3D Printing</h3><p>Printable cementitious materials, reinforced interlayers, durability, and performance of additively manufactured infrastructure elements.</p></div>
+      </div>
+    </section>
+
+    <section class="grid-2">
+      <div>
+        <h2>Selected Projects</h2>
+        <div class="project-list">
+          <p><strong>Polymer Concrete Design Specifications</strong><br /><span class="small">NEx: ACI Center of Excellence for Nonmetallic Building Materials</span></p>
+          <p><strong>Service Life of Bridge Deck Repairs using Flood Coats</strong><br /><span class="small">Oklahoma Department of Transportation</span></p>
+          <p><strong>PC-GFRP Slip-Liner Systems for Culvert Rehabilitation</strong><br /><span class="small">Experimental, finite element, and life-cycle performance evaluation</span></p>
+          <p><strong>Reinforced Interfaces in 3D Printed Concrete</strong><br /><span class="small">Interlayer reinforcement, durability, and structural performance</span></p>
+        </div>
+      </div>
+      <div>
+        <h2>Methods & Capabilities</h2>
+        <ul>
+          <li>Mechanical testing of concrete, polymer concrete, and composites</li>
+          <li>Durability testing: chloride exposure, freeze-thaw, sulfate, and aging</li>
+          <li>Digital image correlation and full-field deformation measurement</li>
+          <li>3D concrete printing and interlayer reinforcement development</li>
+          <li>Finite element modeling and material-performance mapping</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="grid-2">
+      <div>
+        <h2>Teaching</h2>
+        <ul>
+          <li>CEES 3403: Civil Engineering Materials</li>
+          <li>CEES 5723: Reinforced Concrete with FRP</li>
+          <li>CEES 5020: Advanced Materials</li>
+          <li>Proposed: Additive Manufacturing Across Scales</li>
+        </ul>
+      </div>
+      <div>
+        <h2>Student Opportunities</h2>
+        <p>
+          Students interested in infrastructure materials, polymer concrete, FRP systems, durability, sensing, and concrete 3D printing are encouraged to contact the IMMeRSE Lab. Opportunities may be available for Ph.D., M.S., undergraduate research, and summer research projects.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Keywords</h2>
+      <div class="tag-row">
+        <span class="tag">Infrastructure Materials</span>
+        <span class="tag">Polymer Concrete</span>
+        <span class="tag">FRP Composites</span>
+        <span class="tag">Concrete 3D Printing</span>
+        <span class="tag">Durability</span>
+        <span class="tag">Bridge Deck Repair</span>
+        <span class="tag">Culvert Rehabilitation</span>
+        <span class="tag">Resilient Infrastructure</span>
+      </div>
+    </section>
+
+    <footer>
+      Edit this HTML file to add publication links, student names, photos, and updated project details. For PDF export, open in Chrome/Edge and select Print &gt; Save as PDF.
+    </footer>
+  </main>
+</body>
+</html>
